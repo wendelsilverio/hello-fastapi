@@ -13,7 +13,7 @@ dependencies = [
     'fastapi == 0.115.6',
     'httpx == 0.28.0',
     # Security
-    'pyjwt == 2.10.1',
+    'pyjwt == 2.12.0',
     'passlib == 1.7.4',
     'bcrypt == 4.2.1',
     # Test
